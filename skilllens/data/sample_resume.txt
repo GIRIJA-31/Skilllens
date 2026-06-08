@@ -1,0 +1,33 @@
+Jane Smith
+jane.smith@email.com | +1-555-0123 | linkedin.com/in/janesmith | github.com/janesmith
+
+SKILLS
+Python, Machine Learning, TensorFlow, PyTorch, Pandas, NumPy, Scikit-learn, SQL,
+Docker, Git, Statistics, Data Analysis, Matplotlib, Jupyter, Deep Learning, NLP
+
+EXPERIENCE
+Data Analyst — TechCorp Inc. (2022–2024)
+- Built ML pipeline processing 2M records daily, improving efficiency by 40%
+- Created Tableau dashboards used by 50+ stakeholders across 3 departments
+- Reduced customer churn by 25% using logistic regression model
+
+Junior Data Scientist Intern — DataLabs (2021–2022)
+- Trained NLP models for sentiment analysis on 500k customer reviews
+- Achieved 87% accuracy on churn prediction task using scikit-learn
+
+EDUCATION
+B.S. Computer Science — State University, 2022
+GPA: 3.8/4.0
+
+PROJECTS
+Customer Churn Prediction
+- Built ML model with 87% accuracy using Python, scikit-learn, Pandas
+- Deployed using Docker and FastAPI
+
+Sales Forecasting Dashboard
+- Time-series model reducing inventory costs by 25%
+- Frontend built with React and D3.js
+
+CERTIFICATIONS
+Google Data Analytics Professional Certificate
+TensorFlow Developer Certificate
